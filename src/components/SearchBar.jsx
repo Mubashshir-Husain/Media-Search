@@ -29,8 +29,7 @@ export default function SearchBar() {
         />
 
         <button
-          className='rounded-xl bg-indigo-500 px-6 py-3 font-medium text-white shadow-md transition-all duration-300 hover:bg-indigo-600 hover:scale-105 active:scale-95'
-        >
+          className='rounded-xl bg-indigo-500 px-6 py-3 font-medium text-white shadow-md transition-all duration-300 hover:bg-indigo-600 hover:scale-105 active:scale-95'>
           Search
         </button>
       </form>
